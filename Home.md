@@ -2,11 +2,20 @@ The team's aim was to start creating a marketing pack to promote the idea of Moc
 
 More on our thoughts on this topic can be read in the [Medium post written by Jayne](https://medium.com/@jaynecarmichaelnorrie/celebrating-mocktails-code-the-city-challenge-ca1d3b3da7f8).
 
-## Social Media
+## Brainstorm
+![Brainstorm post-its on a board](https://github.com/CodeTheCity/mocktailsawards/blob/master/20180520_143227.jpg?raw=true)
+![Brainstorming mindmap](https://github.com/CodeTheCity/mocktailsawards/blob/master/20180520_143143.jpg?raw=true)
+
+### Research
+Alcohol-free sprites / alternatives: [Seedlip](https://www.seedlipdrinks.com/), [MeMento](http://www.mementodrink.com/en/memento-2/), [Borrago Botanical](https://www.borrago.com/), [Herbie Gin](http://herbiegin.com/en/herbie-virgin-alkoholfri/), [Diferente](https://www.deliciousdrinksshop.co.uk/diferente-genever-dry-blend-alternative-for-gin) 
+
+## Social Media Accounts
 * [Medium - Celebrating Mocktails: Code The City Challenge](https://medium.com/@jaynecarmichaelnorrie/celebrating-mocktails-code-the-city-challenge-ca1d3b3da7f8)
 * [Twitter @mocktailsawards](http://twitter.com/mocktailsawards)
 * [](Facebook Group)
 
-## Resources
+## Resources Used
 * [Unsplash - Stock Photos](https://unsplash.com/)
+
+## Brand concepts
 
