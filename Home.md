@@ -4,7 +4,10 @@ More on our thoughts on this topic can be read in the [Medium post written by Ja
 
 ## Brainstorm
 ![Brainstorm post-its on a board](https://github.com/CodeTheCity/mocktailsawards/blob/master/20180520_143227.jpg?raw=true)
+[Open larger version](https://github.com/CodeTheCity/mocktailsawards/blob/master/20180520_143227.jpg?raw=true)
+
 ![Brainstorming mindmap](https://github.com/CodeTheCity/mocktailsawards/blob/master/20180520_143143.jpg?raw=true)
+[Open larger version](https://github.com/CodeTheCity/mocktailsawards/blob/master/20180520_143143.jpg?raw=true)
 
 ### Research
 Alcohol-free sprites / alternatives: [Seedlip](https://www.seedlipdrinks.com/), [MeMento](http://www.mementodrink.com/en/memento-2/), [Borrago Botanical](https://www.borrago.com/), [Herbie Gin](http://herbiegin.com/en/herbie-virgin-alkoholfri/), [Diferente](https://www.deliciousdrinksshop.co.uk/diferente-genever-dry-blend-alternative-for-gin) 
