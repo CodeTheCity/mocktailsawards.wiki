@@ -8,5 +8,5 @@ More on our thoughts on this topic can be read in the Medium post written by Jay
 * [](Facebook Group)
 
 ## Resources
-* [https://unsplash.com/](Unsplash - Stock photos)
+* [Unsplash - Stock Photos](https://unsplash.com/)
 
