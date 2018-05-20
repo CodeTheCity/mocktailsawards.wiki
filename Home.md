@@ -11,16 +11,18 @@ More on our thoughts on this topic can be read in the [Medium post written by Ja
 
 ### Research
 Alcohol-free sprites / alternatives: 
-*[Seedlip](https://www.seedlipdrinks.com/), 
-*[MeMento](http://www.mementodrink.com/en/memento-2/), 
-*[Borrago Botanical](https://www.borrago.com/), 
-*[Herbie Gin](http://herbiegin.com/en/herbie-virgin-alkoholfri/), 
-*[Diferente](https://www.deliciousdrinksshop.co.uk/diferente-genever-dry-blend-alternative-for-gin) 
-*[Non-alcoholic range available at https://www.deliciousdrinksshop.co.uk/non-alcoholic-sale](https://www.deliciousdrinksshop.co.uk/non-alcoholic-sale)
+* [Seedlip](https://www.seedlipdrinks.com/), 
+* [MeMento](http://www.mementodrink.com/en/memento-2/), 
+* [Borrago Botanical](https://www.borrago.com/), 
+* [Herbie Gin](http://herbiegin.com/en/herbie-virgin-alkoholfri/), 
+* [Diferente](https://www.deliciousdrinksshop.co.uk/diferente-genever-dry-blend-alternative-for-gin) 
+* [Non-alcoholic range available at https://www.deliciousdrinksshop.co.uk/non-alcoholic-sale](https://www.deliciousdrinksshop.co.uk/non-alcoholic-sale)
 
 ## Social Media Accounts
 * [Medium - Celebrating Mocktails: Code The City Challenge](https://medium.com/@jaynecarmichaelnorrie/celebrating-mocktails-code-the-city-challenge-ca1d3b3da7f8)
 * [Twitter @mocktailsawards](http://twitter.com/mocktailsawards)
+* [http://bit.ly/mocktails-awards](http://bit.ly/mocktails-awards)
+* [http://bit.ly/mocktailsawardsmarketingpack](http://bit.ly/mocktailsawardsmarketingpack)
 * [](Facebook Group)
 
 ## Resources Used
